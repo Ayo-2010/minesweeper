@@ -2,6 +2,14 @@
 
 A classic 9 by 9 minesweeper board with ten mines, flags and a timer.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - First click is always safe, including its neighbouring cells
